@@ -1,0 +1,19 @@
+package.json
+  s_a339c6667d3023::t_6c3eadf4706b4e 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "62801c89738519d696fa3f19bcb3fca82193ee38",
+  "prompts": {},
+  "sessions": {
+    "s_a339c6667d3023": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c796dfa6-8c2c-4c4d-83cd-d70ba9138c5f",
+        "model": "unknown"
+      },
+      "human_author": "Nikolay Khaustov <nhaustov@gmail.com>"
+    }
+  }
+}
