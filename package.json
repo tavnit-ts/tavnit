@@ -1,6 +1,6 @@
 {
   "name": "@tavnit-ts/tavnit",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Constrained expression evaluator with text-embedding and value templates",
   "homepage": "https://github.com/tavnit-ts/tavnit#readme",
   "bugs": {
