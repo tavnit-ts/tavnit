@@ -1,0 +1,19 @@
+package.json
+  s_7a64a073f5fabf::t_08f97176d36958 116-119,121,123,135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f557ce8054ece78ae35a88b2a94c63032f9ae304",
+  "prompts": {},
+  "sessions": {
+    "s_7a64a073f5fabf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ce1-76ce-7122-9cd9-eba721a025ba",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Nikolay Khaustov <nhaustov@gmail.com>"
+    }
+  }
+}
