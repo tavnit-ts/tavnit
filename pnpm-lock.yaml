@@ -190,7 +190,7 @@ importers:
         version: 0.5.1
       re2js:
         specifier: ^2.10.0
-        version: 2.10.0
+        version: 2.11.0
       safe-regex2:
         specifier: ^5.1.2
         version: 5.1.2
@@ -939,8 +939,8 @@ packages:
   pure-rand@8.4.2:
     resolution: {integrity: sha512-vvuOGgcuPJAirlHvuQw1TrOiw7ptaIXXmIbNuiNOY6lNGJJH49PQ1Kj4nd783nPdQhQdicgOjVI2yI/9BD6/Ng==}
 
-  re2js@2.10.0:
-    resolution: {integrity: sha512-/P6FNnLbHjXJMRF1dPoZoVTyHvFcuVhbDpzml9DPMlbeErYlZ18GueAaG9GhYhAm/9AN7i7Y6crmDrLX0DeJ4Q==}
+  re2js@2.11.0:
+    resolution: {integrity: sha512-AUEYOZh80ndDTsO4lge/I158J/3DPdBMyl1Al7v01bRbLfbrmTAYY+QzJaNNhNosEyyl0JsPw6aXL/TOCrru0Q==}
     engines: {node: '>=20.0.0'}
 
   require-directory@2.1.1:
@@ -1681,7 +1681,7 @@ snapshots:
 
   pure-rand@8.4.2: {}
 
-  re2js@2.10.0: {}
+  re2js@2.11.0: {}
 
   require-directory@2.1.1: {}
 
