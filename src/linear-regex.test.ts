@@ -1,5 +1,5 @@
 // The linear regex engine must mean what the JavaScript RegExp means for ordinary text.
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { describe, expect, it } from "vitest";
 import { compileLinear, NOT_SPACE, SPACE, translate } from "./builtins/linear-regex.js";
 import { createEngine } from "./engine/engine.js";

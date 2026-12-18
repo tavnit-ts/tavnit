@@ -80,7 +80,7 @@ describe("package manifest", () => {
 describe("utf8Length", () => {
   it("equals the length of the TextEncoder bytes, lone surrogates included", async () => {
     const { utf8Length } = await import("./evaluator/text-template.js");
-    const fc = (await import("fast-check")).default;
+    const fc = await import("fast-check");
     const encoder = new TextEncoder();
     fc.assert(fc.property(fc.string({ unit: "binary", maxLength: 40 }), (s) => utf8Length(s) === encoder.encode(s).length));
     for (const s of ["", "abc", "Привет", "日本", "😀", "a\ud800", "\udc00b", "\ud800𐀀"]) {
